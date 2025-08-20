@@ -1,12 +1,18 @@
-# React + Vite
+Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Form Builder – Create and manage dynamic forms easily.
 
-Currently, two official plugins are available:
+Data Grid – Display large datasets with search, filter, and pagination.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Debounced Search – Optimized client-side search with debounce to avoid unnecessary re-renders.
 
-## Expanding the ESLint configuration
+Responsive Design – Fully responsive layout using custom CSS + Tailwind (works on mobile, tablet, and desktop).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+API Integration – Fetching data from JSONPlaceholder
+.
+
+Error Handling & Loading States – Clear user feedback with loaders and error messages.
+
+Reusable Components – Clean separation of UI components and hooks (useDebounce, DataTable, etc.).
+
+Vercel Deployment – Hosted and accessible online with CI/CD GitHub → Vercel integration.
